@@ -1,5 +1,3 @@
-# Meatballs
-
 ## Ingredients
 * 1 1/2 cups cooked kidney beans (or one 15oz can)
 * 1 large clove of garlic, minced
