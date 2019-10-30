@@ -1,5 +1,3 @@
-# Spaghetti Sauce
-
 ## Ingredients
 * 1 large red onion, diced
 * 4 cloves garlic, diced
