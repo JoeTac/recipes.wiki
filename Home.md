@@ -1,17 +1,17 @@
 Welcome to the recipes wiki!
 
-[Meatball](Meatballs)
-[Spaghetti Sauce](Spaghetti-Sauce)
+* [Meatball](Meatballs)
+* [Spaghetti Sauce](Spaghetti-Sauce)
 
 ### Things to test
-https://minimalistbaker.com/easy-vegan-chocolate/ <-- Chad this one
-https://minimalistbaker.com/the-best-vegan-meatballs/
-https://minimalistbaker.com/how-to-make-vegan-parmesan-cheese/
-https://minimalistbaker.com/wprm_print/35659
-https://minimalistbaker.com/4-ingredient-vegan-easy-brownies/
-https://minimalistbaker.com/vegan-gluten-free-cinnamon-rolls/
-https://minimalistbaker.com/banana-cream-pie-vegan-gf/
-https://www.foodnetwork.ca/healthy-eating/blog/no-bake-chocolate-brownies/
-https://www.foodnetwork.ca/comfort-food/blog/easy-vegan-peanut-butter-cups-35302/
-https://www.foodnetwork.ca/healthy-eating/blog/healthy-no-bake-peanut-butter-cup-pie/
-https://www.foodnetwork.ca/recipe/vegan-banana-bread/18774/
+* https://minimalistbaker.com/easy-vegan-chocolate/ <-- Chad this one
+* https://minimalistbaker.com/the-best-vegan-meatballs/
+* https://minimalistbaker.com/how-to-make-vegan-parmesan-cheese/
+* https://minimalistbaker.com/wprm_print/35659
+* https://minimalistbaker.com/4-ingredient-vegan-easy-brownies/
+* https://minimalistbaker.com/vegan-gluten-free-cinnamon-rolls/
+* https://minimalistbaker.com/banana-cream-pie-vegan-gf/
+* https://www.foodnetwork.ca/healthy-eating/blog/no-bake-chocolate-brownies/
+* https://www.foodnetwork.ca/comfort-food/blog/easy-vegan-peanut-butter-cups-35302/
+* https://www.foodnetwork.ca/healthy-eating/blog/healthy-no-bake-peanut-butter-cup-pie/
+* https://www.foodnetwork.ca/recipe/vegan-banana-bread/18774/
