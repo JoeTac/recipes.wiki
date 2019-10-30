@@ -1,6 +1,7 @@
 Welcome to the recipes wiki!
 
 [Meatball](Meatballs)
+[Spaghetti Sauce](Spaghetti-Sauce)
 
 ### Things to test
 https://minimalistbaker.com/easy-vegan-chocolate/ <-- Chad this one
