@@ -25,6 +25,6 @@ Adapted from: [https://www.thekitchn.com/recipe-slow-cooker-vegan-lentil-chili-2
 **Storage:** Leftovers can be stored in an airtight container in the refrigerator for up to 5 days. It can also be frozen for up to 3 months.
 
 **Substitutes** 
-* I haven't garnished with avocado and cilantro. I sometimes garnish with Kale, Red, Green cabbage.
-* I add more garlic. 3-4 cloves.
+* I haven't garnished with avocado and cilantro. I sometimes garnish with kale, red cabbage, green cabbage.
+* I add more then 2 cloves of garlic. I add at least 3-4 cloves.
 * I use any bell pepper; Green, Red, Yellow, Orange. What ever is in the fridge.
