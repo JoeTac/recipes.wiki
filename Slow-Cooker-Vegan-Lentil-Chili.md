@@ -15,3 +15,6 @@
 * 2 teaspoons kosher salt
 * 1/4 teaspoon freshly ground black pepper
 * Coarsely chopped fresh cilantro and diced avocado, for serving
+
+## Directions
+Place all the ingredients except the cilantro and avocado in a 6-quart or larger slow cooker and stir to combine. Cover and cook until the lentils are tender, 6 to 8 hours on the LOW setting. Stir again and serve topped with cilantro and avocado.
