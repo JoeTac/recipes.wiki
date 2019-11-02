@@ -20,3 +20,6 @@
 1. Place all the ingredients except the cilantro and avocado in a 6-quart or larger slow cooker and stir to combine. Cover and cook until the lentils are tender, 6 to 8 hours on the LOW setting. Stir again and serve topped with cilantro and avocado.
 
 Adapted from: [https://www.thekitchn.com/recipe-slow-cooker-vegan-lentil-chili-240522](https://www.thekitchn.com/recipe-slow-cooker-vegan-lentil-chili-240522)
+
+## Recipe Notes
+**Storage:** Leftovers can be stored in an airtight container in the refrigerator for up to 5 days. It can also be frozen for up to 3 months.
