@@ -1,6 +1,13 @@
 Welcome to the recipes wiki!
 
+=== Breakfast
+* [Instant Pot Apple Cinnamon Oats](Instant-Pot-Apple-Cinnamon-Oats)
+* [Instant Post Banana Oats](Instant-Pot-Bananna-Oats)
+
+=== !Meat
 * [Meatball](Meatballs)
+
+=== Pasta
 * [Spaghetti Sauce](Spaghetti-Sauce)
 
 ### Things to test
