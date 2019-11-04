@@ -25,3 +25,4 @@ Welcome to the recipes wiki!
 * https://www.foodnetwork.ca/comfort-food/blog/easy-vegan-peanut-butter-cups-35302/
 * https://www.foodnetwork.ca/healthy-eating/blog/healthy-no-bake-peanut-butter-cup-pie/
 * https://www.foodnetwork.ca/recipe/vegan-banana-bread/18774/
+* https://simpleveganblog.com/general-tsos-tofu/
