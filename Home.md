@@ -27,3 +27,4 @@ Welcome to the recipes wiki!
 * https://www.foodnetwork.ca/recipe/vegan-banana-bread/18774/
 * https://simpleveganblog.com/general-tsos-tofu/
 * https://www.liveeatlearn.com/mushroom-pulled-pork/
+* https://lovingitvegan.com/vegan-black-bean-burgers/#tasty-recipes-10248
