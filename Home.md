@@ -8,7 +8,7 @@ Welcome to the recipes wiki!
 * [Slow Cooker Vegan Lentil Chili](Slow-Cooker-Vegan-Lentil-Chili)
 
 ### Dessert
-* https://veganheaven.org/recipe/vegan-pumpkin-pie/#wprm-recipe-container-12540
+* [Pumpkin Pie Filling](Pumpkin-Pie-Filling)
 
 ### !Meat
 * [Meatball](Meatballs)
