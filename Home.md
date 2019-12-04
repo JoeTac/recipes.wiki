@@ -8,6 +8,7 @@ Welcome to the recipes wiki!
 * [Slow Cooker Vegan Lentil Chili](Slow-Cooker-Vegan-Lentil-Chili)
 
 ### Dessert
+* [Chocolate Chip Cookies](Chocolate-Chip-Cookies)
 * [Pumpkin Pie Filling](Pumpkin-Pie-Filling)
 
 ### !Meat
