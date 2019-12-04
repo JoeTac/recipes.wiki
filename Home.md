@@ -33,4 +33,3 @@ Welcome to the recipes wiki!
 * https://minimalistbaker.com/easy-vegan-fried-rice/
 * https://www.liveeatlearn.com/mushroom-pulled-pork/
 * https://lovingitvegan.com/vegan-black-bean-burgers/#tasty-recipes-10248
-* https://bakerbynature.com/the-most-wonderful-vegan-chocolate-chip-cookies-ever/
