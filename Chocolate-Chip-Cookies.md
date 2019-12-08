@@ -3,7 +3,7 @@
 * 1 and 1/4 cups light brown sugar, packed
 * 2 tsp vanilla extract
 * 1/4 cup coconut milk (I like to use the thicker Thai variety, but any coconut milk will work)
-* 1 tblsp cup maple syrup
+* 1 tblp maple syrup
 * 2 and 1/4 cups all-purpose flour (be sure not to pack your flour)
 * 1 tsp baking soda
 * 2 cups chocolate chips (use vegan chocolate chips if vegan), divided
