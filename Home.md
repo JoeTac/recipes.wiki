@@ -9,7 +9,7 @@ Welcome to the recipes wiki!
 
 ### Dessert
 * [Chocolate Chip Cookies](Chocolate-Chip-Cookies)
-* [Pie Crust)(Pie-Crust)
+* [Pie Crust](Pie-Crust)
 * [Pumpkin Pie Filling](Pumpkin-Pie-Filling)
 
 ### !Meat
