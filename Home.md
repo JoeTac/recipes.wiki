@@ -12,6 +12,9 @@ Welcome to the recipes wiki!
 * [Pie Crust](Pie-Crust)
 * [Pumpkin Pie Filling](Pumpkin-Pie-Filling)
 
+### Dips
+* [Hummus](Hummus)
+
 ### !Meat
 * [Meatball](Meatballs)
 
