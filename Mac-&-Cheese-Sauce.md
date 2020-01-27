@@ -7,10 +7,10 @@
 * 1/2 tsp granulated onion
 * 1/2 tsp granulated garlic
 * 1/2 tsp salt, more to taste
-* 1/2 teaspoon paprika
-* 3 tablespoons nutritional yeast, more if preferred
+* 1/2 tsp paprika
+* 3 tblsp nutritional yeast, more if preferred
 * 2 tblsp arrow root starch
-* 2 tablespoons fresh lemon juice , more to taste
+* 2 tblsp fresh lemon juice , more to taste
 
 ## Directions
 1. Boil the cashews, potatoes, and carrots until tender (about 8-10 minutes). Drain well and set aside.
