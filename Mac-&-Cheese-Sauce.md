@@ -2,7 +2,7 @@
 * 1/2 cup raw cashews
 * 1 medium potato, peeled & chopped into 1-inch pieces
 * 1 medium carrots, chopped
-* 1 cup unsweetened soy milk (or any plant-based milk)
+* 3/4 cup unsweetened plant-based milk
 * 3/4 cup vegetable broth , low sodium
 * 1/2 tsp granulated onion
 * 1/2 tsp granulated garlic
