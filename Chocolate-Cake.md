@@ -1,6 +1,5 @@
 ## Ingredients
 ### Dry ingredients
-* Dry ingredients:
 * 2 1/2 cups all-Purpose flour
 * 2 cups white sugar
 * 1 cup cocoa powder
