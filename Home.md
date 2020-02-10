@@ -27,6 +27,9 @@ Welcome to the recipes wiki!
 * [Spaghetti Sauce](Spaghetti-Sauce)
 * [Mac & Cheese Sauce](Mac-&-Cheese-Sauce)
 
+### Spreads
+* [Butter](Butter)
+
 ### Things to test
 * https://minimalistbaker.com/easy-vegan-chocolate/ <-- Chad this one
 * https://minimalistbaker.com/the-best-vegan-meatballs/
