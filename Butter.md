@@ -22,4 +22,4 @@ Transfer to a glass container with a lid. (Ensure that your container is perfect
 
 *This recipe makes more cashew cream than is needed in one batch of butter, because most blenders require a minimum volume of ingredients to blend everything smoothly. This cultured cream can be saved for another batch of butter, or thinned out with a few tablespoons of water and used in many recipes that traditionally call for buttermilk or heavy cream (pancakes, biscuits, cream-based pasta sauces, or creamy dressings like ranch or caesar).
 
-Adapted from: https://www.delishknowledge.com/vegan-greek-salad-with-tofu-feta/
+Adapted from: https://sarahsvegankitchen.com/recipes/cultured-vegan-butter/
