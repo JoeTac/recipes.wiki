@@ -17,9 +17,6 @@ Welcome to the recipes wiki!
 * [Pie Crust](Pie-Crust)
 * [Pumpkin Pie Filling](Pumpkin-Pie-Filling)
 
-### Dips
-* [Hummus](Hummus)
-
 ### !Meat
 * [Meatball](Meatballs)
 
@@ -29,6 +26,7 @@ Welcome to the recipes wiki!
 
 ### Spreads
 * [Butter](Butter)
+* [Hummus](Hummus)
 
 ### Things to test
 * https://minimalistbaker.com/easy-vegan-chocolate/ <-- Chad this one
