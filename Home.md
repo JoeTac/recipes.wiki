@@ -11,7 +11,9 @@ Welcome to the recipes wiki!
 * [Slow Cooker Vegan Lentil Chili](Slow-Cooker-Vegan-Lentil-Chili)
 
 ### Dessert
+* [Chocolate Cake](Chocolate-Cake)
 * [Chocolate Chip Cookies](Chocolate-Chip-Cookies)
+* [Chocolate Frosting](Chocolate-Frosting)
 * [Pie Crust](Pie-Crust)
 * [Pumpkin Pie Filling](Pumpkin-Pie-Filling)
 
