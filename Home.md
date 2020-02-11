@@ -24,6 +24,9 @@ Welcome to the recipes wiki!
 * [Spaghetti Sauce](Spaghetti-Sauce)
 * [Mac & Cheese Sauce](Mac-&-Cheese-Sauce)
 
+### Soup
+* [Minestrone](Minestrone)
+
 ### Spreads
 * [Butter](Butter)
 * [Hummus](Hummus)
