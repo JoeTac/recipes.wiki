@@ -20,7 +20,7 @@ Welcome to the recipes wiki!
 ### !Meat
 * [Meatball](Meatballs)
 * [Chicken](Chicken)
-* [Paprika Chicken]Paprika Chicken
+* [Paprika_Chicken]Paprika Chicken
 
 ### Pasta
 * [Spaghetti Sauce](Spaghetti-Sauce)
