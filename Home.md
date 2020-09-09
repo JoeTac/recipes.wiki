@@ -28,6 +28,7 @@ Welcome to the recipes wiki!
 
 ### Soup
 * [Minestrone](Minestrone)
+* [Vegetable Broth](Vegetable-Broth)
 
 ### Spreads
 * [Butter](Butter)
